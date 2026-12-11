@@ -25,3 +25,20 @@ print(marks[0]) #marks of first student (first row)
 print(marks[:,0]) #marks of first subject
 print(marks[1,2]) #marks of second studnet,third subject
 print(marks[0:2,:]) #marks of first two students
+
+#Mathematical Operations on arrray
+print(marks)
+print(marks+5) # add 5 in every element of the array
+print(marks*2) # every digit is multipied by 2
+print(marks-10) # subtract 10 from evry element
+print(marks/5) #every array element is divide by 5
+
+#Aggregation Functions 
+print(marks.sum()) #Calculate sum of all elements
+print(marks.mean()) # Calculate mean (average)
+print(marks.min()) #Find the min element in array
+print(marks.max()) #Find the max element in array
+
+# Axis Operations 
+print(marks.mean(axis=0)) #Coumns wise mean calculation(subject wise average)
+print(marks.mean(axis=1)) # row wise mean (student wise mean)
