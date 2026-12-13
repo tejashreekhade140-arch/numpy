@@ -5,3 +5,10 @@ consumption=np.array([
     [6.9, 9.6, 6.6, 6.7]
 ])
 print(consumption)
+
+#maximum consumption
+peak=np.max(consumption)
+peak_hour=np.argmax(consumption)
+
+print("pear consumption:",peak)
+print("pear hours",peak_hour)
